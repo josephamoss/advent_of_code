@@ -4,7 +4,10 @@ version = "0.1.0"
 description = "Advent of Code Solutions (Python)"
 authors = ["Joseph Amoss <j.amoss22@outlook.com>"]
 readme = "README.md"
-packages = [{ include = "aoc_2024" }]
+packages = [
+    { include = "aoc_2024" },
+    { include = "aoc_2026" }
+    ]
 package-mode = false
 
 
